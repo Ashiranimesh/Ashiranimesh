@@ -95,19 +95,7 @@ public class Ashira {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashiranimesh&theme=redical&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
-</p>
-
-<p align="center">
   <img src="https://ghchart.rshah.org/FE428E/Ashiranimesh" width="100%" alt="Contribution Calendar"/>
-</p>
-
-## 🏆 Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy-theta-pink-91.vercel.app/?username=Ashiranimesh&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=-1" alt="GitHub Trophies"/>
-  </a>
 </p>
 
 <!-- ===================== CONNECT ===================== -->
