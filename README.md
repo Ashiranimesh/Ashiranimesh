@@ -82,39 +82,6 @@ public class Ashira {
   <img src="https://skillicons.dev/icons?i=idea,vscode,git,github,postman&perline=5" alt="Tools"/>
 </p>
 
-<!-- ===================== PROJECTS ===================== -->
-## 📂 Featured Projects
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>🧸 Smart Tikirilia</h3>
-      <p>An <b>IoT-based smart doll</b> promoting Sri Lankan tourism and culture.</p>
-      <img src="https://img.shields.io/badge/IoT-FE428E?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Hardware-A855F7?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Culture-2B1055?style=flat-square"/>
-    </td>
-    <td align="center" width="33%">
-      <h3>🎉 CampusEvents</h3>
-      <p>A <b>web application</b> for discovering and managing campus events.</p>
-      <img src="https://img.shields.io/badge/Web%20App-FE428E?style=flat-square"/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-    </td>
-    <td align="center" width="33%">
-      <h3>📦 Products API</h3>
-      <p>A <b>RESTful API</b> in Java & Spring Boot practising CRUD and OOP.</p>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-    </td>
-  </tr>
-</table>
-
-<!-- 💡 Tip: replace the table above with live repo cards once you know the repo names:
-<a href="https://github.com/Ashiranimesh/REPO_NAME">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Ashiranimesh&repo=REPO_NAME&theme=radical&hide_border=true" />
-</a>
--->
-
 <!-- ===================== STATS ===================== -->
 ## 📊 GitHub Analytics
 
@@ -128,13 +95,19 @@ public class Ashira {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashiranimesh&theme=redical&hide_border=true&area=true&bg_color=141321&color=FE428E&line=A855F7&point=FFFFFF" width="100%" alt="Contribution Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashiranimesh&theme=redical&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/FE428E/Ashiranimesh" width="100%" alt="Contribution Calendar"/>
 </p>
 
 ## 🏆 Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ashiranimesh&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies"/>
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy-theta-pink-91.vercel.app/?username=Ashiranimesh&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=-1" alt="GitHub Trophies"/>
+  </a>
 </p>
 
 <!-- ===================== CONNECT ===================== -->
